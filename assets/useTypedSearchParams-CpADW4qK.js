@@ -1,0 +1,2 @@
+import{r as t}from"./mui-CLujwKGh.js";import{f as y,p as S,g as m}from"./index-Ct02L3ge.js";function d(a){const[o,r]=y(),s=o.toString(),e=t.useMemo(()=>S(a,s?`?${s}`:""),[a,s]),u=t.useCallback(c=>{const n=m(a,c);r(n)},[a,r]),p=t.useCallback(c=>{const n={...e,...c},P=m(a,n);r(P)},[a,r,e]);return{queryParams:e,setQueryParams:u,mergeQueryParams:p}}export{d as u};
+//# sourceMappingURL=useTypedSearchParams-CpADW4qK.js.map

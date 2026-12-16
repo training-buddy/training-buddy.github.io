@@ -1,0 +1,2 @@
+import{r as s,j as t,ac as e,a9 as a,T as i}from"./mui-CLujwKGh.js";function o(r){return t.jsxs(e,{sx:{position:"relative",display:"inline-flex"},children:[t.jsx(a,{variant:"determinate",...r}),t.jsx(e,{sx:{top:0,left:0,bottom:0,right:0,position:"absolute",display:"flex",alignItems:"center",justifyContent:"center"},children:t.jsx(i,{variant:"caption",component:"div",color:"text.secondary",children:`${Math.round(r.value)}%`})})]})}const l=s.memo(o);export{l as C};
+//# sourceMappingURL=CircularProgressWithLabel-DCyFCmLS.js.map

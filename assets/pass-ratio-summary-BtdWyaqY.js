@@ -1,0 +1,2 @@
+const s=10;function f(t,r){return t.length<10?t:t.filter(e=>e.passRatio<=r)}function M(t,r,e){const n=t.length;if(n===0)return{kind:"empty"};if(n<10){const i=t.reduce((a,u)=>a+u,0);return{kind:"summary",total:n,averagePassRatio:e?Math.round(i/n):null}}const o=t.filter(i=>i<=r).length;return{kind:"histogram",samples:t,total:n,filteredCount:o}}export{s as H,M as d,f};
+//# sourceMappingURL=pass-ratio-summary-BtdWyaqY.js.map

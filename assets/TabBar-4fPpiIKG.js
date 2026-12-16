@@ -1,0 +1,2 @@
+import{j as l,ac as e,a3 as t,a2 as d}from"./mui-CLujwKGh.js";function m({value:s,onChange:i,tabs:o,action:r,"aria-label":n}){return l.jsxs(e,{sx:{display:"flex",alignItems:"center",gap:1,borderBottom:1,borderColor:"divider"},children:[l.jsx(t,{value:s,onChange:(a,x)=>i(x),variant:"scrollable",scrollButtons:!1,"aria-label":n,sx:{flex:1,minWidth:0,"& .MuiTab-root":{minWidth:0,px:1.5}},children:o.map(a=>l.jsx(d,{value:a.id,label:a.label},a.id))}),r&&l.jsx(e,{sx:{flexShrink:0},children:r})]})}export{m as T};
+//# sourceMappingURL=TabBar-4fPpiIKG.js.map
