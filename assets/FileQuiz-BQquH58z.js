@@ -1,0 +1,2 @@
+import{r as e}from"./ContentNavigationBar-Boc2-c-K.js";import{r as t}from"./QuizLayout-DatvUYdr.js";import{t as n}from"./useFileQuizCards-Bg-d8P7h.js";import{t as r}from"./useQuizSession-CIkILjBv.js";import{in as i}from"./mui-BAiMmHqa.js";var a=i();function o({contentId:t,View:i}){let{owner:o=``,repo:s=``,path:c}=t,{file:l,cards:u}=n(t),d=r(u,l);return e(l?.content.name),a.jsx(i,{quizState:d,scope:{kind:`file`,file:{owner:o,repo:s,path:c}}})}function s(e){return a.jsx(t,{children:a.jsx(o,{...e})})}export{s as t};
+//# sourceMappingURL=FileQuiz-BQquH58z.js.map

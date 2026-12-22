@@ -1,0 +1,2 @@
+import{J as e,g as t}from"./index-DsXf7DTY.js";var n=t(`githubToken`,void 0),r={owner:`flash-man-9d6a2`,repo:`default`},i=t(`flashManConfig`,{viewType:`list`,sortByDateDesc:!1,repos:[]}),a=t(`learnConfig`,{shuffle:!1,qaDirection:`forward`,qaType:`one-from-many`,hideHint:!1,soundOnLearning:!0,ttsForQuestion:!1,ttsForAnswer:!1,ttsLang:`ko-KR`,showTimer:!0,drawPad:!0}),o=t(`tutorTtsEnabled`,!1),s=t(`fmWeeklyGoalDays`,5),c=e(100);export{c as a,a as i,i as n,o,n as r,s,r as t};
+//# sourceMappingURL=atoms-P2nm1UWd.js.map

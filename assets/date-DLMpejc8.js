@@ -1,0 +1,2 @@
+function e(e){return`${e.getFullYear()}-${String(e.getMonth()+1).padStart(2,`0`)}-${String(e.getDate()).padStart(2,`0`)}`}function t(t){return e(new Date(t))}function n(e){let[t,n,r]=e.split(`-`).map(Number);return new Date(t,n-1,r)}export{n,e as r,t};
+//# sourceMappingURL=date-DLMpejc8.js.map

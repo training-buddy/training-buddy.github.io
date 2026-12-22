@@ -1,0 +1,2 @@
+import{Y as e,f as t}from"./index-DsXf7DTY.js";import{c as n}from"./trainingPlans-BuktEkf1.js";function r(){let{user:r}=t();return e({queryKey:[`trainingPlans`,r?.id],queryFn:()=>n(r?.id),enabled:!!r,refetchOnMount:`always`})}export{r as t};
+//# sourceMappingURL=useTrainingPlans-CsB-KW72.js.map

@@ -1,0 +1,2 @@
+import{t as e}from"./useTypedSearchParams-CScP7vLg.js";import{o as t}from"./index-DsXf7DTY.js";import{t as n}from"./WordOrderView-BXznBF6u.js";import{t as r}from"./FileQuiz-BQquH58z.js";import{in as i}from"./mui-BAiMmHqa.js";var a=i();function o(){let{queryParams:i}=e(t.flashMan.learn.wordOrder.$config);return a.jsx(r,{contentId:i,View:n})}export{o as WordOrderPage};
+//# sourceMappingURL=word-order-27B_tJBU.js.map

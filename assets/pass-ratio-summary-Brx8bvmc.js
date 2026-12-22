@@ -1,0 +1,2 @@
+function e(e,t){return e.length<10?e:e.filter(e=>e.passRatio<=t)}function t(e,t,n){let r=e.length;if(r===0)return{kind:`empty`};if(r<10){let t=e.reduce((e,t)=>e+t,0);return{kind:`summary`,total:r,averagePassRatio:n?Math.round(t/r):null}}return{kind:`histogram`,samples:e,total:r,filteredCount:e.filter(e=>e<=t).length}}export{e as n,t};
+//# sourceMappingURL=pass-ratio-summary-Brx8bvmc.js.map
