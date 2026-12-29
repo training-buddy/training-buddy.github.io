@@ -1,0 +1,2 @@
+import{M as e,ut as t}from"./index-23TweF58.js";import{c as n}from"./trainingPlans-nLgR0qwl.js";function r(){let{user:r}=e();return t({queryKey:[`trainingPlans`,r?.id],queryFn:()=>n(r?.id),enabled:!!r,refetchOnMount:`always`})}export{r as t};
+//# sourceMappingURL=useTrainingPlans-B5EhPpa3.js.map

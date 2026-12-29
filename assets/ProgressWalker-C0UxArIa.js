@@ -1,0 +1,2 @@
+import{sn as e,t,tt as n}from"./mui-T-j3Evav.js";var r=`cubic-bezier(0.23, 1, 0.32, 1)`,i=`cubic-bezier(0.77, 0, 0.175, 1)`;function a(){return t(`(prefers-reduced-motion: reduce)`,{noSsr:!0})}var o=e(),s=250;function c({answered:e,total:t,children:r}){let c=a();return o.jsx(n,{sx:{overflow:`hidden`,pointerEvents:`none`},children:o.jsx(n,{sx:{height:28},style:{transform:`translateX(calc((100% - 28px) * ${e/t}))`,transition:c?`none`:`transform ${s}ms ${i}`},children:r})})}export{a as i,i as n,r,c as t};
+//# sourceMappingURL=ProgressWalker-C0UxArIa.js.map

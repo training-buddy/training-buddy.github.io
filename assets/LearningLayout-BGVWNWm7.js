@@ -1,0 +1,2 @@
+import{o as e}from"./rolldown-runtime-CRPlNszT.js";import{ln as t,q as n,sn as r}from"./mui-T-j3Evav.js";import{rt as i}from"./index-23TweF58.js";var a=e(t(),1),o=r(),s=a.memo(function(){return o.jsx(n,{maxWidth:`md`,sx:{padding:`0`},children:o.jsx(i,{})})});export{s as default};
+//# sourceMappingURL=LearningLayout-BGVWNWm7.js.map

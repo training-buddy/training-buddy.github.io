@@ -1,0 +1,2 @@
+import{rt as e}from"./index-23TweF58.js";import{q as t,sn as n,tt as r}from"./mui-T-j3Evav.js";import"./new-BGn8P2-9.js";import"./detail-Dk04HZyd.js";import"./edit-Rl5n4ef3.js";var i=n();function a(){return i.jsx(t,{maxWidth:`md`,disableGutters:!0,children:i.jsx(r,{sx:{mt:{xs:2,sm:4},mb:4,px:{xs:1,sm:2}},children:i.jsx(e,{})})})}export{a as ExecutionsPage};
+//# sourceMappingURL=executions-Ba6JvVuM.js.map

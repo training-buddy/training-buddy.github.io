@@ -1,0 +1,2 @@
+import{t as e}from"./useTypedSearchParams-Baz9KfwL.js";import{x as t}from"./index-23TweF58.js";import{t as n}from"./OneFromManyView-Dkw2Wuf8.js";import{t as r}from"./FileQuiz-Qhx5C7Xr.js";import{sn as i}from"./mui-T-j3Evav.js";var a=i();function o(){let{queryParams:i}=e(t.flashMan.learn.oneFromMany.$config);return a.jsx(r,{contentId:i,View:n})}export{o as OneFromManyPage};
+//# sourceMappingURL=one-from-many-CpRVnnKd.js.map

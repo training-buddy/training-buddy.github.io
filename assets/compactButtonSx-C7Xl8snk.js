@@ -1,0 +1,2 @@
+var e={minWidth:96,height:32,px:1.25,whiteSpace:`nowrap`,transition:e=>[e.transitions.create([`background-color`,`border-color`,`color`],{duration:150}),`transform 160ms cubic-bezier(0.23, 1, 0.32, 1)`].join(`, `),"&:active":{transform:`scale(0.97)`},"&::after":{content:`""`,position:`absolute`,insetInline:0,insetBlock:-6},"@media (prefers-reduced-motion: reduce)":{"&:active":{transform:`none`}}};export{e as t};
+//# sourceMappingURL=compactButtonSx-C7Xl8snk.js.map

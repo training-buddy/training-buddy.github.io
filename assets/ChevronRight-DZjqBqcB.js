@@ -1,0 +1,2 @@
+import{Bt as e,sn as t}from"./mui-T-j3Evav.js";var n=t(),r=e(n.jsx(`path`,{d:`M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z`}),`ChevronRight`);export{r as t};
+//# sourceMappingURL=ChevronRight-DZjqBqcB.js.map

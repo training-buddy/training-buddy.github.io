@@ -1,0 +1,2 @@
+import{t as e}from"./useTypedSearchParams-Baz9KfwL.js";import{x as t}from"./index-23TweF58.js";import{t as n}from"./ShortAnswerView-ChxNLl0P.js";import{t as r}from"./FileQuiz-Qhx5C7Xr.js";import{sn as i}from"./mui-T-j3Evav.js";var a=i();function o(){let{queryParams:i}=e(t.flashMan.learn.shortAnswer.$config);return a.jsx(r,{contentId:i,View:n})}export{o as ShortAnswerPage};
+//# sourceMappingURL=short-answer-CqV3NjKW.js.map

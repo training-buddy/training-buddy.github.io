@@ -1,0 +1,2 @@
+function e(e){return`${e.getFullYear()}-${String(e.getMonth()+1).padStart(2,`0`)}-${String(e.getDate()).padStart(2,`0`)}`}function t(e){let[t,n,r]=e.split(`-`).map(Number);return new Date(t,n-1,r)}export{e as n,t};
+//# sourceMappingURL=date-lfTaGVBc.js.map
